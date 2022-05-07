@@ -1,5 +1,7 @@
 # Indexer CS configuration
 
+![alt text](https://github.com/Valsvirtuals/Indexer/blob/main/media/cs.png?raw=true)
+
 ## part list:  
 ### 3D printed:  
 - module frame  
