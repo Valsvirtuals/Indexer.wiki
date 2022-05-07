@@ -1,28 +1,62 @@
-Welcome to the Indexer wiki!
+# want to build your own Indexer?
 
+## Step 1) build ProtoGlove  
+indexer is only a module that goes onto the ProtoGlove modular Prototyping platform  
+This aproach allow for high modularity while being compatible with a very wide range of hand sizes.  
+So you will need to make a [ProtoGlove](https://github.com/Valsvirtuals/ProtoGlove) first
 
+---
+
+## Step 2) chose an Indexer configuration
 every Indexer configuration names follow the [ProtoGlove module feature set naming convetion](https://github.com/Valsvirtuals/ProtoGlove/wiki/Protoglove-Module-feature-set-naming-convention)
 
 - [C](https://github.com/Valsvirtuals/Indexer/wiki/Indexer-C)  
-mono-curl only, simplest for knuckle elulation  
+mono-curl only _(for knuckle elulation, Lucid glove prototype 3 equivalent)_  
 
 - [CS](https://github.com/Valsvirtuals/Indexer/wiki/Indexer-CS)  
-relatively low effort mono-curl + splay finger tracking only  
+mono-curl + splay _(relatively low effort)_  
 
 - [CF](https://github.com/Valsvirtuals/Indexer/wiki/Indexer-CF)  
-Lucid glove prototype 4 equivalent mono-curl + force feedback  
+mono-curl + force feedback _(Lucid glove prototype 4 equivalent)_  
 
 - [CSF](https://github.com/Valsvirtuals/Indexer/wiki/Indexer-CSF)  
-current Flagship Indexer with mono-curl, splay and forcefeedback  
+mono-curl + splay + force feedback _(current Flagship Indexer)_  
 
 - [CC](https://github.com/Valsvirtuals/Indexer/wiki/Indexer-CC)  
-untested,  
+**/!\ untested** multi-curl only  
 
 - [CCS](https://github.com/Valsvirtuals/Indexer/wiki/Indexer-CCS)  
-untested, require analog multiplexers to make a fully founctional glove  
+**/!\ untested** multi-curl + splay _(require analog multiplexers to make a fully founctional glove)_  
 
 - [CCF](https://github.com/Valsvirtuals/Indexer/wiki/Indexer-CCF)  
-untested  
+**/!\ untested** multi-curl + force feedback  
 
 - [CCSF](https://github.com/Valsvirtuals/Indexer/wiki/Indexer-CCSF)  
-untested, top of the line Indexer, require analog multiplexers to make a fully founctional glove  
+**/!\ untested** multi-curl + splay + force feedback _(top of the line Indexer, require analog multiplexers to make a fully founctional glove)_  
+
+---
+
+## Step 3) Source the materials
+
+
+---
+
+## Step 4) build the modules  
+
+_this is where i'll put link to the video tutorial_  
+
+---
+
+## Step 5) wiring  
+
+[ESP32 wiring diagram](https://github.com/Valsvirtuals/Indexer/wiki/wiring-and-pinout)
+
+---
+
+## Step 6) Firmware  
+
+[Flexia's OpenGlove Firmware](https://github.com/JohnRThomas/OpenGloves-Firmware)
+
+---
+
+## Step 7) Enjoy your gloves! 😄
