@@ -1,0 +1,1 @@
+![alt text](https://https://github.com/Valsvirtuals/Indexer/blob/main/media/ProtoGlove%20parts%20requierd%20for%20Indexer.PNG?raw=true)
