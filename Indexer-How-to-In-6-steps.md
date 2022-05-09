@@ -36,8 +36,9 @@ mono-curl + splay + force feedback _(current Flagship Indexer)_
 
 ---
 
-## Step 3) Source the materials
+## Step 3) Source the materials  
 
+[check the sourcing matrials wiki page](https://github.com/Valsvirtuals/Indexer/wiki/Sourcing-materials)  
 
 ---
 
