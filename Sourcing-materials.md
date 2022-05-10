@@ -19,7 +19,7 @@ reff:
 expected price per unit: varies a lot so idk but don't go too cheap  
 
 **where to find?**  
-Amazon
+Amazon has a lot of choise, tho quality can vary
 
 ---
 ### ESP32:  
