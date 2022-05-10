@@ -39,14 +39,19 @@ type : flat head
 **where to find?**  
 hardware store  
 
+----
+### Wire  
+size: around 25 gauge  
+_(i like to use repurposed 40 lane IDE ribbon cable, can work with 80 lane cables but they are much thinner)_
+
 ---
-### fishing line
+### fishing line _(only for Force feedback)_
 max diameter: 0.8mm
 material:  
 - nylon (should work fine)   
 - nylon coated stainlees steel (for maximum strength, and minimum stretch, but stiffer, not mendatory)
 
 **where to find?**  
-Amazon has a bit of choise
-you might have some luck at the Hardware store
-fishing supply store??
+Amazon has a bit of choise  
+you might have some luck at the Hardware store  
+fishing supply store??  
