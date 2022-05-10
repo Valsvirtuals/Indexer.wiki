@@ -32,7 +32,7 @@ expected price per unit: 6 to 9 $/€
 
 ---
 ### Nails:  
-length: >15mm  
+length: >15mm (30mm recomended, same as protoglove, so you don't have to buy the same thing twice)  
 diameter : 2mm  
 type : flat head  
 
@@ -42,4 +42,11 @@ hardware store
 ---
 ### fishing line
 max diameter: 0.8mm
+material:  
+- nylon (should work fine)   
+- nylon coated stainlees steel (for maximum strength, and minimum stretch, but stiffer, not mendatory)
 
+**where to find?**  
+Amazon has a bit of choise
+you might have some luck at the Hardware store
+fishing supply store??
