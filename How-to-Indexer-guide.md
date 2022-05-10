@@ -5,6 +5,8 @@ indexer is only a module that goes onto the ProtoGlove modular Prototyping platf
 This aproach allow for high modularity while being compatible with a very wide range of hand sizes.  
 So you will need to make a [ProtoGlove](https://github.com/Valsvirtuals/ProtoGlove) first
 
+here's a [Google spreadsheet](https://docs.google.com/spreadsheets/d/1oWjx9U01U8e45vOYeP7d888cRRkzjNNSkjrAy8YsBNY/edit?usp=sharing) to help you select only the parts needed for Indexer *(big thanks to Benevision for making this!)*
+
 ---
 
 ## Step 2) chose an Indexer configuration
