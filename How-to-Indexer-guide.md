@@ -58,8 +58,7 @@ _this is where i'll put link to the video tutorial_
 
 ## Step 6) Firmware  
 
-Indexer uses [Flexia's OpenGlove Firmware](https://github.com/JohnRThomas/OpenGloves-Firmware) to reach it's full potential.  
-you can use the [pinout diagram](https://github.com/Valsvirtuals/Indexer/wiki/wiring-and-pinout) to help you configure the firmware
+[Installing Firmware](https://github.com/Valsvirtuals/Indexer/wiki/Instailng-firmware)
 
 ---
 
