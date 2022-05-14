@@ -1,3 +1,8 @@
+# Itroduction & Disclaimer  
+/!\ THIS IS STILL A PROTOTYPE /!\ and thus some things are subject to change.
+it's far from perfect. it is not easy to make, and will takes some time to get it working! you've been warned.
+i don't take any responsibility in your disapointment.
+
 # want to build your own Indexer?
 
 ## Step 1) build ProtoGlove  
