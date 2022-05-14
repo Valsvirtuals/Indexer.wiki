@@ -46,7 +46,7 @@ _(i like to use repurposed 40 lane IDE ribbon cable, can work with 80 lane cable
 
 ---
 ### fishing line _(only for Force feedback)_
-max diameter: 0.8mm
+max diameter: 0.8mm  
 material:  
 - nylon (should work fine)   
 - nylon coated stainlees steel (for maximum strength, and minimum stretch, but stiffer, not mendatory)
