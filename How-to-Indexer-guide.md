@@ -32,16 +32,20 @@ mono-curl + force feedback _(Lucid glove prototype 4 equivalent)_
 mono-curl + splay + force feedback _(current Flagship Indexer)_  
 
 - [CC](https://github.com/Valsvirtuals/Indexer/wiki/Indexer-CC)  
-**/!\ UNTESTED, EXPERIMENTAL** multi-curl only  
+**/!\ UNTESTED, EXPERIMENTAL**  
+multi-curl only  
 
 - [CCS](https://github.com/Valsvirtuals/Indexer/wiki/Indexer-CCS)  
-**/!\ UNTESTED, EXPERIMENTAL** multi-curl + splay _(require analog multiplexers to make a fully founctional glove)_  
+**/!\ UNTESTED, EXPERIMENTAL**  
+multi-curl + splay _(require analog multiplexers to make a fully founctional glove)_  
 
 - [CCF](https://github.com/Valsvirtuals/Indexer/wiki/Indexer-CCF)  
-**/!\ UNTESTED, EXPERIMENTAL** multi-curl + force feedback  
+**/!\ UNTESTED, EXPERIMENTAL**  
+multi-curl + force feedback  
 
 - [CCSF](https://github.com/Valsvirtuals/Indexer/wiki/Indexer-CCSF)  
-**/!\ UNTESTED, EXPERIMENTAL** multi-curl + splay + force feedback _(top of the line Indexer, require analog multiplexers to make a fully founctional glove)_  
+**/!\ UNTESTED, EXPERIMENTAL**  
+multi-curl + splay + force feedback _(top of the line Indexer, require analog multiplexers to make a fully founctional glove)_  
 
 ---
 
