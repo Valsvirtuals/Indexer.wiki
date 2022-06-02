@@ -74,3 +74,5 @@ _this is where i'll put link to the video tutorial_
 ---
 
 ## Step 7) Enjoy your gloves! 😄
+
+[here's a list of games known to be compatible with OpenGlove](https://github.com/LucidVR/opengloves-driver/wiki/Game-Compatibility-List)
