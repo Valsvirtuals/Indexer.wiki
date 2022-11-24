@@ -57,7 +57,7 @@ multi-curl + splay + force feedback _(top of the line Indexer, require analog mu
 
 ## Step 4) build the modules  
 
-_this is where i'll put link to the video tutorial_  
+link to the [video tutorial](https://www.youtube.com/watch?v=R4z_pNbKnNo)  
 
 ---
 
