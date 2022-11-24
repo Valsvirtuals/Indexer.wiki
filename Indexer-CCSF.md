@@ -17,7 +17,7 @@
 - cable nut (2)  
 
 ### materials:  
-- potentiometer (2)  
+- potentiometer (3)  
 - 9g servo  
 - nail 2 x 13 mm  
 - nail 2 x 9 mm  
